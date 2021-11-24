@@ -4,6 +4,8 @@ Everest is a linux distro based off of the busybox coreutils and the linux-zen k
 
 This distro aims to provide advanced users with a system that adapts to their needs, and as such is not recommended for beginners.
 
+Note that this tutorial follows the systemd installation.
+
 **First Steps**
 
 Acquire the iso of your choice from this repository and flash it to a USB, then boot to the USB.
