@@ -29,18 +29,20 @@ Then run cfdisk on your target drive. For instance:
 Partition your drives accordingly:
 
 
-`**BIOS**
+`BIOS
 
 (optional) swap     more than 512 mb
 
 root     rest of the drive
 
 
-**UEFI**
+UEFI
 
 efi     more than 300 mb
-(optional) swap     more than 512 mb
-root     rest of the drive
 
-`
+(optional) swap     more than 512 mb
+
+root     rest of the drive`
+
+
 Ensure the boot flag is set (if you are running BIOS)
