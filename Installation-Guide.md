@@ -16,7 +16,9 @@ Verify the boot mode
 
 If the command returns an error, you are not running in UEFI.
 
-Ping a website to test the internet connection.
+Ping a website to test the connection
+
+**Disk Partitioning**
 
 List all drives using
 
@@ -29,7 +31,7 @@ Then run cfdisk on your target drive. For instance:
 Partition your drives accordingly:
 
 
-`BIOS
+BIOS
 
 (optional) swap     more than 512 mb
 
@@ -42,7 +44,93 @@ efi     more than 300 mb
 
 (optional) swap     more than 512 mb
 
-root     rest of the drive`
+root     rest of the drive
 
 
 Ensure the boot flag is set (if you are running BIOS)
+
+Make filesystems on the new partitions. For example:
+
+`mkfs.ext4 /dev/root_partition`
+
+`mkfs.vfat -F32 /dev/efi_partition`
+
+`mkswap /dev/swap_partition`
+
+Mount the drives, and create mount points as needed.
+
+`mount /dev/root_partition /mnt`
+
+`mount /dev/efi_partition /mnt/boot/efi`
+
+`swapon /dev/swap_partition`
+
+**Installation**
+
+Edit the mirrors if needed, located in /etc/ups/mirrors
+
+Install the base system
+
+`ups-base /mnt base linux linux-firmware`
+
+base-devel and a text editor may be useful
+
+**Configuration**
+
+Generate the fstab file
+
+`genfstab -U /mnt >> /mnt/etc/fstab`
+
+It may be a good idea to check this file for errors.
+
+Enter the chroot environment
+
+`everest-chroot /mnt`
+
+Set the timezone
+
+`ln -sf /usr/share/zoneinfo/Region/City /etc/localtime`
+
+Generate /etc/adjtime
+
+`hwclock --systohc`
+
+Edit /etc/locale.gen and uncomment the locales you will need. Then generate the locales
+
+`locale-gen`
+
+Create /etc/locale.conf and add the following line
+
+`LANG=en_US.UTF-8`
+
+Make the keyboard layout persistent if needed
+
+Set your hostname (in this example we will be using vim as our editor)
+
+`vim /etc/hostname`
+
+`my_hostname`
+
+Add the following to /etc/hosts
+
+`127.0.0.1     localhost
+::1     localhost
+127.0.1.1     my_hostname.localhost`
+
+Install a bootloader (in this example we will be using GRUB)
+
+`ups install grub`
+
+Run the appropriate installation commands. In addition, install the package that reflects your CPU
+
+`intel-ucode`
+
+`amd-ucode`
+
+Exit chroot
+
+`exit` OR ctrl + d
+
+Unmount the drives
+
+Reboot the system. Remember to remove the installation media or else you will be put back into the installation.
