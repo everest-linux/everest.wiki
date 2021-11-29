@@ -121,7 +121,7 @@ Add the following to /etc/hosts
 
 Install a bootloader (in this example we will be using GRUB)
 
-`ups install grub`
+`ups -F grub`
 
 Run the appropriate installation commands. In addition, install the package that reflects your CPU
 
