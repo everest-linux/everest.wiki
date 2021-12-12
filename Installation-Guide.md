@@ -73,9 +73,11 @@ Edit the mirrors if needed, located in /etc/ups/mirrors
 
 Install the base system
 
-`ups-base /mnt base linux linux-firmware`
+`glacier-base /mnt base linux linux-firmware`
 
 base-devel and a text editor may be useful
+
+Note that different kernel packages can be installed. For instance, Linux Zen provides more performance, while Linux Hardened provides more securiry.
 
 **Configuration**
 
@@ -121,7 +123,7 @@ Add the following to /etc/hosts
 
 Install a bootloader (in this example we will be using GRUB)
 
-`ups -F grub`
+`glacier -F grub`
 
 Run the appropriate installation commands. In addition, install the package that reflects your CPU
 
