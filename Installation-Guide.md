@@ -1,10 +1,12 @@
-Everest is a linux distro based off of the busybox coreutils and the linux-zen kernel.
+Everest is a source based linux distribution that aims to provide flexibility and ease of use.
 
 **Preface**
 
 This distro aims to provide advanced users with a system that adapts to their needs, and as such is not recommended for beginners.
 
 Note that this tutorial follows the systemd installation.
+
+Note that installation will typically take longer than binary distributions. This is completely normal and should be expected.
 
 **First Steps**
 
@@ -32,24 +34,11 @@ Then run cfdisk on your target drive. For instance:
 
 Partition your drives accordingly:
 
+BIOS - root (whole drive) - swap (optional, at least 512 MB)
 
-BIOS
+UEFI - efi (at least 256 MB) - root (rest of the drive) - swap (optional, at least 512 MB)
 
-(optional) swap     more than 512 mb
-
-root     rest of the drive
-
-
-UEFI
-
-efi     more than 300 mb
-
-(optional) swap     more than 512 mb
-
-root     rest of the drive
-
-
-Ensure the boot flag is set (if you are running BIOS)
+Ensure the boot flag is set to your **ROOT PARTITION** (if you are running BIOS)
 
 Make filesystems on the new partitions. For example:
 
@@ -69,11 +58,11 @@ Mount the drives, and create mount points as needed.
 
 **Installation**
 
-Edit the mirrors if needed, located in /etc/ups/mirrors
+Compile the base system
 
-Install the base system
+`glacier -F --baseinstall base linux linux-firmware && glacier -Us`
 
-`glacier-base /mnt base linux linux-firmware`
+On a typical modern system, this process shouldn't take more than half an hour. On an older system, this process may take upwards of 3 hours.
 
 base-devel and a text editor may be useful
 
@@ -117,19 +106,23 @@ Set your hostname (in this example we will be using vim as our editor)
 
 Add the following to /etc/hosts
 
-`127.0.0.1     localhost
-::1     localhost
-127.0.1.1     my_hostname.localhost`
+`127.0.0.1     localhost`
+
+`::1     localhost`
+
+`127.0.1.1     my_hostname.localhost`
 
 Install a bootloader (in this example we will be using GRUB)
 
 `glacier -F grub`
 
-Run the appropriate installation commands. In addition, install the package that reflects your CPU
+Run the appropriate installation commands (in the case of GRUB, this will be `grub-install /dev/efi_partition/`. In addition, install the package that reflects your CPU
 
 `intel-ucode`
 
 `amd-ucode`
+
+Install any extra drivers you may need. Notably, on Nvidia systems, it will probably be a good idea to compile `nvidia`
 
 Exit chroot
 
