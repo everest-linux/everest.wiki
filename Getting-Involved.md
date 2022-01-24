@@ -1,4 +1,4 @@
-# Getting Involved
+**This page shows every way you can help out the distro**
 
 ---
 
@@ -17,3 +17,9 @@ Helping out new Everest users ensures our community stays vibrant. If anyone has
 **Write software**
 
 Do you know how to code? Write some programs for us!
+
+---
+
+**Help with ISO releases**
+
+We release a new ISO every 6 months. We are always looking for people to help with releasing them.
