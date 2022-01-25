@@ -20,6 +20,8 @@ Everest does not come with a package manager. For most users, they may want to c
 
 _scratchpkg_, from Venom Linux, is a more advanced source based package manager, but takes time to get used to.
 
+If you are confident you can manage packages yourself, see [this page](https://linuxfromscratch.org/lfs/view/stable/chapter08/pkgmgt.html) from Linux from Scratch
+
 ---
 
 # Boot
