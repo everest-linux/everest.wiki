@@ -19,3 +19,39 @@ The default init system on Everest is OpenRC (although a systemd edition of the 
 Everest does not come with a package manager. For most users, they may want to configure one, such as _Homebrew_. Homebrew can also be configured before installation if you wish to have your base system updated through _Homebrew_.
 
 _scratchpkg_, from Venom Linux, is a more advanced source based package manager, but takes time to get used to.
+
+---
+
+# Boot
+
+**Microcode**
+
+The behavior of your processor may be unexpected. Compile a microcode tarball to correct this.
+
+---
+
+# Graphical User Interface
+
+**Display Server**
+
+Xorg and Wayland are display servers that allow graphical applications to run.
+
+**Display Drivers**
+
+Most graphics cards work well under the default driver, however most people will want to install a driver. Compile the tarball that matches your card's manufacturer.
+
+Nvidia cards are a hit or miss on linux, and generally are a headache to configure at first, however work 99% of the time once configured.
+
+**Desktop Environments**
+
+Desktop Environments are collections of software, notably a window manager, a panel, file manager, terminal, themes, icons, and a text editor. Most users will feel familiar with these.
+
+Some recommended options are Xfce, LXDE, LXQt, KDE Plasma, and GNOME. Desktop environments tend to take up more resources than Window managers.
+
+** Window Managers**
+
+Users interested in minimalism may prefer to install a standalone window manager. These are generally more customizable than desktop environments and take up less resources.
+
+**Display Managers**
+
+Most desktop environments include a display manager, a program that automatically starts the desktop and manages logins.
