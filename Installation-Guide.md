@@ -90,3 +90,9 @@ Install: `make install`
 
 Fix the path to the executable: `sed '/RTLDLIST=/s@/usr@@g' -i /usr/bin/ldd`
 
+Install the configuration file and runtime for _nscd_:
+
+`cp -v ../nscd/nscd.conf /etc/nscd.conf`
+
+`mkdir -pv /var/cache/nscd`
+
