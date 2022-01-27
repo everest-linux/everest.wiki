@@ -8,6 +8,10 @@
 
 The base Everest installation leaves you with only the root (superuser) account. It is strongly recommended to create a non-privileged user. Remaining logged into the root account for prolonged periods of time is insecure, as it exposes you to potential attacks. If you need the root account, consider installing _sudo_ or _doas_.
 
+For sudo, uncomment the line permitting %wheel.
+
+For doas, add the following to /etc/doas.conf: `permit :wheel`
+
 **OpenRC Management**
 
 The default init system on Everest is OpenRC (although a systemd edition of the distro is available). It would be a good idea to learn how to configure and use it to your liking.
