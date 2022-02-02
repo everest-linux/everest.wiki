@@ -5,6 +5,8 @@
 
 Just today I realized that Cinnamon's logo is very similar to ours. I changed the logo color from orange to purple to avoid any possible confusion.
 
+Edit: changed it again lol
+
 ---
 
 **Preparing for release 1.0**
