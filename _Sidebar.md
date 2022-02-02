@@ -1,4 +1,4 @@
-![alt text](https://raw.githubusercontent.com/amogus3016/amogus3016/main/everest(no%20text).png)
+![alt text](https://raw.githubusercontent.com/everest-linux/amogus3016/main/new%20everest.png)
 # Welcone to the Everest Linux wiki!
 
 **IRC Channels (libera.chat)**
