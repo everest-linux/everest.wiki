@@ -2,6 +2,12 @@
 
 ---
 
+**Everest Linux Summit 0.0.1-systemd-rc Installation Tarball has been released**
+
+The tarball containing the necessary tools to install Everest Linux Summit has been released. Note that this is a pre-release and as such may be unstable. Please report these issues to us as soon as possible.
+
+---
+
 **Almost done**
 
 The LFS build booted successfully. Now all I need to do is configure the network, package manager, and graphical environment, and we’re ready to release.
