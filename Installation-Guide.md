@@ -10,6 +10,20 @@ Note that installation will typically take longer than binary distributions. Thi
 
 Note that this distribution does not come with any package manager. It is recommended to configure one now (for homebrew, `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` should be run as the root user.)
 
+The installation will be broken down into these steps:
+
+- Step 1: Disk preparation
+
+- Step 2: Unpacking the toolchain tarball
+
+- Step 3: Entering chroot
+
+- Step 4: Installing the base system
+
+- Step 5: Configuring the base system
+
+- Step 6: Making the system bootable
+
 # First Steps
 
 Partition your disks accordingly, using `fdisk`, `cfdisk`, `parted`, etc.
