@@ -2,6 +2,14 @@
 
 ---
 
+**Everest tarball releases are on hold until more packages are ported to Glacier**
+
+Title says it all. I feel as if Everest's development has kicked off at a steady rate. In order to deliver an actually functioning distro, rather than simply a rootfs tarball, I will be suspending new tarball releases until all important system packages have been ported to https://github.com/everest-linux/glacier-pkgs
+
+You can track the development of Glacier, and install it on your existing distro at https://github.com/everest-linux/glacier
+
+---
+
 **Everest Linux Summit 0.0.1-systemd-rc Installation Tarball has been released**
 
 The tarball containing the necessary tools to install Everest Linux Summit has been released. Note that this is a pre-release and as such may be unstable. Please report these issues to us as soon as possible.
