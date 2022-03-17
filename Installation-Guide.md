@@ -33,6 +33,8 @@ Entering chroot allows you to install packages to the new root system.
 
 Now that we are inside the chroot environment, we can install packages to the new root system.
 
+The following symbols will identify packages
+
 **Glacier**
 
 This package contains the Glacier package manager, which manages installed packages on the system. It uses wget and tar as its backends, both of which are included in the tarball.
@@ -49,3 +51,7 @@ chmod +x UPDATE-GLACIER.sh
 ```
 
 _Note: Glacier is independent from the package management system and as such is not managed. You will need to run UPDATE-GLACIER.sh any time there is an update. It is recommended to change the name of the script to UPDATE-GLACIER (`cp UPDATE-GLACIER.sh UPDATE-GLACIER`) and move it to /bin (`mv UPDATE-GLACIER /bin`)_
+
+**Man-pages**
+
+This packages contains 2,000+ manpages for the system.
