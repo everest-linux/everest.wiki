@@ -69,3 +69,5 @@ Users interested in minimalism may prefer to install a standalone window manager
 Most desktop environments include a display manager, a program that automatically starts the desktop and manages logins.
 
 Window managers will not need a display manager and will simply be started through running `startx`.
+
+A preconfigured build of dwm, slstatus, and ddmenu
