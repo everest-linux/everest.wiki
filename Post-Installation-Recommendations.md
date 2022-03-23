@@ -34,6 +34,10 @@ If you are confident you can manage packages yourself, see [this page](https://l
 
 The behavior of your processor may be unexpected. Install `intel-microcode` or `amd-microcode` to correct this.
 
+**Dual Boot**
+
+If you wish to set up dual boot on your system, you will need to install`os-prober`. Make sure the drive you wish to add to GRUB is mounted, then remake grub.cfg: `rm -rf /boot/grub/grub.cfg && grub-mkconfig -o /boot/grub/grub.cfg`
+
 ---
 
 # Graphical User Interface
@@ -41,11 +45,14 @@ The behavior of your processor may be unexpected. Install `intel-microcode` or `
 **Display Server**
 
 Xorg and Wayland are display servers that allow graphical applications to run. Install either `xorg` or `wayland` to get started.
+
 **Display Drivers**
 
-Most graphics cards work well under the default driver, however most people will want to install a driver. Compile the tarball that matches your card's manufacturer.
+Most AMD/Intel graphics cards work well on Linux right out of the box. For better performance, `amdvlk` can be installed.
 
 Nvidia cards are a hit or miss on linux, and generally are a headache to configure at first, however work 99% of the time once configured.
+
+Most users will want to use the proprietary Nvidia driver (`nvidia`), however if you wish to use the open source Nouveau driver, install `nouveau`.
 
 **Desktop Environments**
 
@@ -60,3 +67,5 @@ Users interested in minimalism may prefer to install a standalone window manager
 **Display Managers**
 
 Most desktop environments include a display manager, a program that automatically starts the desktop and manages logins.
+
+Window managers will not need a display manager and will simply be started through running `startx`.
