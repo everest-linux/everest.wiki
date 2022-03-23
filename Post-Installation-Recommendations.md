@@ -32,7 +32,7 @@ If you are confident you can manage packages yourself, see [this page](https://l
 
 **Microcode**
 
-The behavior of your processor may be unexpected. Compile a microcode tarball to correct this.
+The behavior of your processor may be unexpected. Install `intel-microcode` or `amd-microcode` to correct this.
 
 ---
 
@@ -40,8 +40,7 @@ The behavior of your processor may be unexpected. Compile a microcode tarball to
 
 **Display Server**
 
-Xorg and Wayland are display servers that allow graphical applications to run.
-
+Xorg and Wayland are display servers that allow graphical applications to run. Install either `xorg` or `wayland` to get started.
 **Display Drivers**
 
 Most graphics cards work well under the default driver, however most people will want to install a driver. Compile the tarball that matches your card's manufacturer.
