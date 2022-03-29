@@ -147,3 +147,15 @@ file
 ```
 ---
 **(!) (B) Readline**
+---
+**(!) (S) (L) Linux**
+
+This package contains the Linux kernel.
+
+To install Linux:
+
+glacier-cache
+[ ? ] Enter package name:
+linux
+
+Once the package is cached, unpack the archive and run `make menuconfig` to edit your kernel's configuration file.
