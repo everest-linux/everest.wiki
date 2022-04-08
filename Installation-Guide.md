@@ -195,11 +195,11 @@ This package contains the Linux kernel.
 **You will need to cache the package to install it.**
 
 To install Linux:
-
+```
 glacier-cache
 [ ? ] Enter package name:
 linux
-
+```
 Once the package is cached, unpack the archive and run `make mrproper`. This ensures the source tree is clean. Run `make menuconfig` to edit your kernel's configuration file. From here, any configurations desired can be enabled or disabled.
 
 _Note: The IPv6 protocol is highly recommended by systemd developers._
