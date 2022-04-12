@@ -206,7 +206,7 @@ _Note: The IPv6 protocol is highly recommended by systemd developers._
 ```
 Networking support --->
      Networking options --->
-      <*> The IPv^ protocol [CONFIG_IPV6]
+      <*> The IPv6 protocol [CONFIG_IPV6]
 ```
 See [this page from LFS](https://linuxfromscratch.org/lfs/view/stable-systemd/chapter10/kernel.html) which describes other necessary kernel options.
 
