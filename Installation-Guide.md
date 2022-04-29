@@ -8,6 +8,8 @@ Everest may be installed using the following methods:
 
 **rootfs tarball (RECOMMENDED)** - The way Everest was intended to be installed. Provides the most flexibility, but issues can arise if you do not have a rescue USB.
 
+Note that whatever option you choose, you will still need the rootfs tarball.
+
 # First Steps
 
 Create a disk partition for your root filesystem, and a boot partition or any other partitions you may want to make.
@@ -24,7 +26,7 @@ To install Everest, you will need the installation tarball. These can be found o
 
 While focused to /mnt/everest (`cd $EV`), run the following command to unpack the tarball:
 
-`tar -xpf  everestlinux-summit-X.X.X-systemd-rc.tar.xz`
+`tar -xpvf  everestlinux-summit-X.X.X-systemd-rc.tar.xz --xatt
 
 Enter the chroot environment:
 ```
