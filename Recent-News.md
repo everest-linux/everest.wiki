@@ -1,5 +1,9 @@
 **All news older than 1 year will be moved to _News Archive_.**
 
+**Transitioning from LFS to CLFS**
+
+We are utilizing CLFS as a guide for tarball releases, instead of LFS. We feel as if busybox is better suited for our distro than GNU.
+
 ---
 
 **Everest tarball releases are on hold until more packages are ported to Glacier**
