@@ -89,6 +89,17 @@ glacier-install
 iana-etc
 ```
 ---
+**(!) (S) (L) libgcc**
+
+This package contains a library for the GCC compiler.
+
+To install libgcc:
+```
+glacier-install
+[ ? ] Enter package name:
+libgcc
+```
+---
 **(!) (S) (L) musl**
 
 This package contains the standard C library.
@@ -99,7 +110,17 @@ glacier-install
 [ ? ] Enter package name:
 musl
 ```
+---
+**(!) (S) busybox**
 
+This package contains common UNIX utilities packaged in a single binary.
+
+To install busybox:
+```
+glacier-install
+[ ? ] Enter package name:
+busybox
+```
 ---
 **(!) (S) (L) Linux**
 
