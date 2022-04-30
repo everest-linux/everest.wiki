@@ -26,7 +26,7 @@ To install Everest, you will need the installation tarball. These can be found o
 
 While focused to /mnt/everest (`cd $EV`), run the following command to unpack the tarball:
 
-`tar -xpvf  everestlinux-summit-X.X.X-systemd-rc.tar.xz --xatt
+`tar xpvf everestlinux-summit-X.X.X-systemd.tar.xz --xattrs-include='*.*' --numeric-owner`
 
 Enter the chroot environment:
 ```
@@ -89,106 +89,17 @@ glacier-install
 iana-etc
 ```
 ---
-**(!) (S) (L) Glibc**
+**(!) (S) (L) musl**
 
-This package contains the GNU C Library
+This package contains the standard C library.
 
-To install Glibc:
+To install musl:
 ```
 glacier-install
 [ ? ] Enter package name:
-glibc
+musl
 ```
-_Assuming you know how, musl libc can be used as a replacement._
 
----
-**(!) (B) Zlib**
-
-This package contains compression routines.
-
-To install Zlib:
-```
-glacier-install
-[ ? ] Enter package name:
-zlib
-```
----
-**(!) (S) Bzip2
-
-This package contains programs used to create and unpack bz2 archives.
-
-To install Bzip2:
-```
-glacier-install
-[ ? ] Enter package name:
-bzip2
-```
----
-**(!) (S) Xz**
-
-This package contains programs used to create and unpack xz archives.
-
-To install Xz:
-```
-glacier-install
-[ ? ] Enter package name:
-xz
-```
----
-**(!) (S) Zstd**
-
-This package contains compression algorithms.
-
-To install Zstd:
-```
-glacier-install
-[ ? ] Enter package name:
-zstd
-```
----
-**(!) (B) File**
-
-This package determines file types.
-
-To install File:
-```
-glacier-install
-[ ? ] Enter package name:
-file
-```
----
-**(!) (B) Readline**
-
-This package provides command line editing and history.
-
-To install Readline:
-```
-glacier-install
-[ ? ] Enter package name:
-readline
-```
----
-**(!) (S) M4**
-
-This package provides a macro processor
-
-To install Readline:
-```
-glacier-install
-[ ? ] Enter package name:
-m4
-```
----
-**(!) (B) Bc**
-
-This package contains a numeric processing language.
-
-To install Bc:
-```
-glacier-install
-[ ? ] Enter package name:
-bc
-```
 ---
 **(!) (S) (L) Linux**
 
