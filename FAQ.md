@@ -4,13 +4,13 @@
 
 Q: How beginner friendly is Everest?
 
-A: Everest is not intended to be beginner friendly out of the box. Even for advanced users, the initial absence of a package manager may be a dealbreaker.
+A: Everest Summit is not intended to be beginner friendly, however Everest Hike is designed to work out of the box with no configuration necessary.
 
 -----
 
 Q: How is package management handled on Everest?
 
-A: There is no package manager installed by default. If you need a package manager, check out https://brew.sh
+A: Everest comes with the Glacier package manager, which is written in shell and compiles packages. It comes with caching, timestamping, and logging capabilities
 
 -----
 
@@ -22,7 +22,7 @@ A: Everest is built off of Linux From Scratch, with extra tools to aid in instal
 
 Q: Should I use Everest as a beginner?
 
-A: Unless you have an experienced user to help you set up your system, Everest is not suitable for beginners.
+A: Unless you have an experienced user to help you set up your system, Everest Summit is not suitable for beginners. If you are not good at using computers, you may even need a friend to help you set up Everest Hike.
 
 -----
 
