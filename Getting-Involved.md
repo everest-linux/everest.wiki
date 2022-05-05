@@ -4,7 +4,7 @@
 
 **Introduce yourself**
 
-The most simple but effective step of getting involved is to introduce yourself to the community. Drop into one of our IRC channels (#everestlinux, #everestlinux-ot) and say hi.
+The most simple but effective step of getting involved is to introduce yourself to the community. Drop into one of our IRC channels (#everestlinux, #everestlinux-ot), or our discord server, and say hi.
 
 ---
 
@@ -23,3 +23,7 @@ Do you know how to code? Write some programs for us!
 **Help with ISO releases**
 
 We release a new ISO every 6 months. We are always looking for people to help with releasing them.
+
+---
+
+**Contribute Packages**
