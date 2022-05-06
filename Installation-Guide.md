@@ -10,6 +10,8 @@ Everest may be installed using the following methods:
 
 Note that whatever option you choose, you will still need the rootfs tarball.
 
+Note that in case you do not have the experience to install Summit, you can always run `setup-everest`.
+
 # First Steps
 
 Create a disk partition for your root filesystem, and a boot partition or any other partitions you may want to make.
@@ -220,3 +222,4 @@ In the case of GRUB, install `os-prober` and `efibootmgr` (for UEFI), then insta
 grub-install /dev/sdx # for MBR
 grub-install --target=x86_64-efi --efi-directory=/boot --bootloader-id=grub # for UEFI
 ```
+Power off the system and remove the USB
