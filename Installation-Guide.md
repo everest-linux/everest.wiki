@@ -43,6 +43,13 @@ Entering chroot allows you to install packages to the new root system.
 
 Now that we are inside the chroot environment, we can install packages to the new root system.
 
+Before we start installing packages, creating `/etc/make.conf` is recommended. This is so if your CPU has a thread count greater than 1, you can utilize more.
+```
+# /etc/make.conf
+
+MAKEFLAGS=-jX
+```
+
 The following symbols will identify packages:
 ```
 (!) Vital system package, should not be omitted
@@ -122,6 +129,17 @@ glacier-install
 busybox
 ```
 ---
+**(!) (S) vim
+
+This package contains a text editor.
+
+To install vim:
+```
+glacier-install
+[ ? ] Enter package name:
+vim
+```
+---
 **(!) (S) (L) Linux**
 
 This package contains the Linux kernel.
@@ -179,4 +197,26 @@ install uhci_hcd /sbin/modprobe ehci_hcd ; /sbin/modprobe -i uhci_hcd ; true
 
 # End /etc/modprobe.d/usb.conf
 EOF
+```
+
+# Configuring the system
+
+Now we must configure the system.
+
+For easy access to the root account, it is recommended to install `sudo` or `doas`. This will remove the need to log in as root with `su` and will require only invoking `sudo` or `doas`.
+
+Create `/etc/hostname` and enter your desired hostname.
+
+Create `/etc/hosts` and enter the following:
+```
+127.0.0.1     localhost
+::1     localhost
+127.0.1.1     localdomain     hostname
+```
+Install a bootloader capable of booting a Linux system (such as `grub`)
+
+In the case of GRUB, install `os-prober` and `efibootmgr` (for UEFI), then install it to the system:
+```
+grub-install /dev/sdx # for MBR
+grub-install --target=x86_64-efi --efi-directory=/boot --bootloader-id=grub # for UEFI
 ```
