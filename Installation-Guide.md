@@ -207,6 +207,15 @@ Now we must configure the system.
 
 For easy access to the root account, it is recommended to install `sudo` or `doas`. This will remove the need to log in as root with `su` and will require only invoking `sudo` or `doas`.
 
+In the case of `sudo`, the following line will need to be uncommented from `/etc/sudoers`:
+```
+%wheel    ALL=(ALL) ALL
+```
+In the case of `doas`, the `/etc/doas.conf` file will need to be created, containing the following:
+```
+permit :wheel
+```
+
 Create `/etc/hostname` and enter your desired hostname.
 
 Create `/etc/hosts` and enter the following:
